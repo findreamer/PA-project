@@ -1,0 +1,69 @@
+# 生产环境配置
+app:
+  prefix: ''
+  port: 8080
+  logger:
+    # 项目日志存储路径，相对路径（相对本项目根目录）或绝对路径
+    dir: '../logs'
+    level: 'info'
+  # 文件相关
+  file:
+    # 是否为本地文件服务或cos
+    isLocal: true
+    # location 文件上传后存储目录，相对路径（相对本项目根目录）或绝对路径
+    location: '../upload'
+    # 文件服务器地址，生产环境配置为可访问域名
+    domain: 'https://your-production-domain.com'
+    # 文件虚拟路径, 必须以 / 开头， 如 https://your-production-domain.com/static/****.jpg  , 如果不需要则 设置 ''
+    serveRoot: '/upload'
+    # 文件大小限制，单位M
+    maxSize: 10
+
+# 数据库配置
+db:
+  mysql:
+    host: 'your-production-db-host'
+    username: 'production-db-user'
+    password: '${DB_PASSWORD}'  # 使用环境变量避免硬编码
+    database: 'pa_edu'
+    port: 3306
+    charset: 'utf8mb4'
+    logger: 'file'
+    logging: false  # 生产环境关闭详细日志
+    multipleStatements: false
+    dropSchema: false
+    synchronize: false
+    supportBigNumbers: true
+    bigNumberStrings: true
+
+# redis 配置
+redis:
+  host: 'your-redis-host'
+  password: '${REDIS_PASSWORD}'  # 使用环境变量避免硬编码
+  port: 6379
+  db: 0
+  keyPrefix: 'prod:'
+
+# jwt 配置
+jwt:
+  secretkey: '${JWT_SECRET_KEY}'  # 使用环境变量避免硬编码
+  expiresin: '1h'
+  refreshExpiresIn: '2h'
+
+# 权限 白名单配置
+perm:
+  router:
+    whitelist:
+      [
+        { path: '/captchaImage', method: 'GET' },
+        { path: '/register', method: 'POST' },
+        { path: '/login', method: 'POST' },
+        { path: '/logout', method: 'POST' },
+        { path: '/perm/{id}', method: 'GET' },
+        { path: '/upload', method: 'POST' },
+      ]
+
+# 用户相关
+# 初始密码， 重置密码
+user:
+  initialPassword: '123456'

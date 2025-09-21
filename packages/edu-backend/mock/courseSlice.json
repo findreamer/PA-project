@@ -1,0 +1,82 @@
+[
+  {
+    "courseId": 628,
+    "chapter_number": 1,
+    "timestamp": "00:00:00-00:03:29",
+    "chapter_title": "内容生成的应用场景与技术原理",
+    "chapter_content": "本部分系统介绍了AIGC（人工智能生成内容）的核心概念与技术原理，涵盖文本、图像、视频等多模态内容生成。重点解析了文本生成在新闻摘要、电商推荐语、文学创作等场景的应用案例，图像生成在艺术创作、产品设计、影视特效中的实践，以及视频生成技术的最新进展。同时说明了生成对抗网络、深度学习等技术基础，强调其在提升内容生产效率和个性化体验中的价值。",
+    "course_slice_link": "https://dzpl.msxf.com/student/courseSystem/study?collegeId=60&collegeCourseId=587&courseId=628&startTime=00%3A00%3A00&endTime=00%3A03%3A29&chapter_number=1"
+  },
+  {
+    "courseId": 628,
+    "chapter_number": 2,
+    "timestamp": "00:03:30-00:11:52",
+    "chapter_title": "场景化多轮对话的业务实践",
+    "chapter_content": "本单元聚焦多轮对话在客服、电商、智能家居等场景的应用逻辑。通过京东智能选品、智能空调控制、语音助手等案例，说明系统如何通过上下文理解、意图识别和状态跟踪实现连续交互。重点演示了客服场景中密码重置、商品推荐等多轮对话流程，以及医疗健康领域通过分步问诊实现精准科室推荐的机制，强调对话连贯性与任务导向的实现方式。",
+    "course_slice_link": "https://dzpl.msxf.com/student/courseSystem/study?collegeId=60&collegeCourseId=587&courseId=628&startTime=00%3A03%3A30&endTime=00%3A11%3A52&chapter_number=2"
+  },
+  {
+    "courseId": 628,
+    "chapter_number": 3,
+    "timestamp": "00:11:53-00:24:06",
+    "chapter_title": "PA平台的内容生成应用案例",
+    "chapter_content": "本部分展示PA平台在实际业务中的应用，包括翻译智能体的中英互译流程、商务邮件撰写助手的多语言转换功能，以及绩效面谈模拟系统的设计逻辑。通过全局变量配置、提示词构建、对话状态管理等操作，说明如何利用大模型实现内容生成与场景化交互。特别演示了邮件生成案例中从需求输入到完整邮件输出的自动化流程，体现平台在提升办公效率方面的价值。",
+    "course_slice_link": "https://dzpl.msxf.com/student/courseSystem/study?collegeId=60&collegeCourseId=587&courseId=628&startTime=00%3A11%3A53&endTime=00%3A24%3A06&chapter_number=3"
+  },
+  {
+    "courseId": 628,
+    "chapter_number": 4,
+    "timestamp": "00:24:07-00:45:08",
+    "chapter_title": "电销场景的技术实现与合规要点",
+    "chapter_content": "本单元深入解析装修行业电销场景的技术实现方案，包含敏感词检测、数字格式转换、错别字修正等关键处理节点。通过判断用户是否首轮沟通的分支逻辑，演示如何构建包含欢迎语生成、对话引导、需求挖掘的完整流程。重点强调合规检测机制，包括敏感词过滤、内容规范校验和对话终止控制，确保电销场景符合法律法规要求，同时通过模型微调和提示词优化提升对话准确性和专业性。",
+    "course_slice_link": "https://dzpl.msxf.com/student/courseSystem/study?collegeId=60&collegeCourseId=587&courseId=628&startTime=00%3A24%3A07&endTime00%3A45%3A08&chapter_number=4"
+  },
+  {
+    "courseId": 635,
+    "chapter_number": 1,
+    "timestamp": "00:00:00-00:07:30",
+    "chapter_title": "Prompt定义与核心任务类型解析",
+    "chapter_content": "本部分系统讲解了Prompt（提示词）的定义及其在大模型交互中的关键作用，重点说明其作为模型输入的引导性功能。介绍了四种核心任务类型：角色扮演（如翻译专家设定）、自然语言理解（文本摘要生成）、科学知识问答及世界通识回答。通过实际案例演示了不同任务类型的应用场景，强调角色扮演和自然语言理解在业务中的高频使用价值。",
+    "course_slice_link": "https://dzpl.msxf.com/student/courseSystem/study?collegeId=60&collegeCourseId=594&courseId=635&startTime=00%3A00%3A00endTime=00%3A07%3A30&chapter_number=1"
+  },
+  {
+    "courseId": 635,
+    "chapter_number": 2,
+    "timestamp": "00:07:31-00:15:20",
+    "chapter_title": "Prompt编写框架与五要素构成",
+    "chapter_content": "详细拆解了Prompt的结构化编写方法，明确包含角色设定、任务说明、执行步骤、输出格式和示例引导五个核心要素。通过对比优化前后的Prompt案例，展示如何通过明确任务边界（如姓名一致性校验）和结构化指令提升模型输出质量。特别强调System Prompt的全局设定作用与User Prompt的实时交互特性，为后续优化提供理论基础。",
+    "course_slice_link": "https://dzpl.msxf.com/student/courseSystem/study?collegeId=60&collegeCourseId=594&courseId=635&startTime=00%3A07%3A31endTime=00%3A15%3A20&chapter_number=2"
+  },
+  {
+    "courseId": 635,
+    "chapter_number": 3,
+    "timestamp": "00:15:21-00:25:10",
+    "chapter_title": "Prompt优化技巧与常见问题应对",
+    "chapter_content": "聚焦Prompt优化实践，重点讲解分隔符使用（避免用户输入被误判为任务指令）、示例引导（Few-Shot）设置、文本加工节点应用等方法。通过具体案例演示如何解决模型角色遗忘问题（如多轮对话中任务混淆），并提供输出格式约束技巧（如限定时间格式）。强调通过迭代测试和平台评估工具持续优化Prompt效果。",
+    "course_slice_link": "https://dzpl.msxf.com/student/courseSystem/study?collegeId=60&collegeCourseId=594&courseId=635&startTime=00%3A15%3A21endTime=00%3A25%3A10&chapter_number=3"
+  },
+  {
+    "courseId": 635,
+    "chapter_number": 4,
+    "timestamp": "00:25:11-00:35:00",
+    "chapter_title": "平台Prompt模板应用与调优",
+    "chapter_content": "介绍平台提供的Prompt工程化工具，包括预置模板库（如标签分类、文本摘要）的使用方法。演示如何通过AI对话节点导入模板并进行参数调整，结合评估模块测试不同Prompt效果。重点说明如何基于业务需求修改模板结构，例如调整输出字段或优化任务逻辑，同时提供自定义Prompt的保存与复用策略。",
+    "course_slice_link": "https://dzpl.msxf.com/student/courseSystem/study?collegeId=60&collegeCourseId=594&courseId=635&startTime=00%3A25%3A11endTime=00%3A35%3A00&chapter_number=4"
+  },
+  {
+    "courseId": 635,
+    "chapter_number": 5,
+    "timestamp": "00:35:01-00:46:30",
+    "chapter_title": "多轮对话与流式交互配置",
+    "chapter_content": "解析多轮对话场景下的Prompt管理方案，说明聊天记录存储机制（支持6轮对话信息携带）。演示流式处理的实现逻辑（输入字节流实时推理）与非流式处理的区别，指导用户根据业务需求选择交互模式。通过具体案例展示如何在画布中编排多节点对话流程（如会员信息查询场景），并提供对话节点输出整合技巧。",
+    "course_slice_link": "https://dzpl.msxf.com/student/courseSystem/study?collegeId=60&collegeCourseId=594&courseId=635&startTime=00%3A35%3A01endTime=00%3A46%3A30&chapter_number=5"
+  },
+  {
+    "courseId": 635,
+    "chapter_number": 6,
+    "timestamp": "00:46:31-00:58:46",
+    "chapter_title": "复杂场景Prompt设计实践",
+    "chapter_content": "针对多身份角色（如金融+物理专家）和跨领域任务，提出问题分类处理方案。演示如何通过AI节点分工实现专业领域隔离，再通过文本加工统一输出。结合天气查询等混合意图案例，说明多节点输出拼装技巧。最后强调模型迭代的持续优化策略，建议通过实际业务数据持续验证和调整Prompt配置。",
+    "course_slice_link": "https://dzpl.msxf.com/student/courseSystem/study?collegeId=60&collegeCourseId=594&courseId=635&startTime=00%3A46%3A31endTime=00%3A58%3A46&chapter_number=6"
+  }
+]
